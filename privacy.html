@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ThreadSatchel privacy policy</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header><a href="index.html">ThreadSatchel</a><a href="index.html">Support guide</a></header>
+<main class="prose-page">
+<p class="kicker">ThreadSatchel 1.19.0</p>
+<h1>Privacy policy</h1>
+<p>ThreadSatchel is a local archive for AI chats and reusable project notes. The extension has no account service, analytics or advertising. It does not upload your archive to the publisher.</p>
+<h2>What this extension handles</h2>
+<p>When you open the panel or switch tabs, ThreadSatchel checks the active tab address to identify a supported chat site. Grant or revoke access separately for ChatGPT, Claude, Gemini, DeepSeek, Perplexity and Grok in Settings. When you choose Save chat (or press Alt+Shift+S), it reads loaded messages, roles, the page title and URL, which can include personal, confidential or sensitive information. It converts message content to text and Markdown locally, preserving LaTeX equations and stripping hidden UI/reasoning chrome where supported. Capture may omit unloaded history, images and attachments.</p>
+<p>When you grant access to a supported tab, ThreadSatchel also matches that tab's title locally against your saved Memory Packs to suggest relevant notes — no title or query leaves your device. Optional Obsidian / local folder sync (Pro) uses the browser's File System Access API strictly on your click to read Markdown notes (including nested subfolders) and write Markdown files directly to a folder you choose; on Chromium/Edge/Opera, the folder handle can be persisted locally in IndexedDB for 1-click incremental sync. Nothing is uploaded. The optional selector diagnostic in Settings reports only extension version, browser target, platform, hostname, turn count (user and AI) and whether a composer was found — never message content.</p>
+<p>Chats, saved versions, dates, titles, URLs, tags, folders, search data, memory packs and imported files' selected text are stored in the extension's local database. Activation details and failed attempt counters stay in separate extension storage. Previous offline keys remain local until you choose to activate or remove them. The monthly meter stores the month and estimated usage on this device, separately from backups. Older per-record counts are combined into one total when you next add to your usage.</p>
+<h2>What you share</h2>
+<p>Markdown summaries use local text analysis. Confirming an attachment gives the active chat site a file and may start an upload immediately. When you insert a memory pack or prompt, the destination site can read the text immediately, before you press Send. Its own policies apply. Sensitive text detection can miss information. Check the destination and selected notes carefully. The extension never presses Send. You can also copy text to the system clipboard or create files and printed copies outside the vault. Clipboard services, file synchronization, printers and other applications may have access to those copies.</p>
+<p>The extension does not sell personal data or use it for advertising or model training. The use and transfer of information received from Google APIs adheres to the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+<h2>Pro activation</h2>
+<p>Free requires no sign-in. When you choose Continue with Google, a separate page uses Google and Firebase Authentication to verify your identity. Google and Firebase process your account information, including your email address, and connection data under their own policies. Firebase maintains an authentication account. The sign-in page uses temporary in-memory authentication.</p>
+<p>The publisher’s Cloudflare service receives a Firebase identity token that can include your name, email and profile image URL, your signed profile request and your license key on every sign-in. It verifies the token and links a digest of the Firebase account identifier to the license ID. The licensing database retains this link across sign-outs. It stores up to 3 active profile public keys and their last check times (in <code>owner_devices</code>), revocations and short-lived replay prevention digests. The database stores no raw token, full license key or email. Signing in on a 4th profile replaces the oldest active profile. No chats or memory text are sent for authentication.</p>
+<p>The browser stores a non-exportable profile key and signed access valid for 7 days offline. While visible the panel normally checks once per day using the license ID and signed profile request. No email or sales key is required for renewal. Free remains available when Pro expires.</p>
+<h2>Pro purchases and support</h2>
+<p>Free needs no sign-in. Pro checkout takes place outside the extension. If you buy through Payhip, Payhip handles order details and license delivery. PayPal handles payment. The seller can receive your name, email, order details, payment status and license information to fulfill your order, resolve support requests, process refunds and maintain required records. The extension does not send them your vault, chat history or draft text. Do not include these in a support request.</p>
+<p>These providers apply their own privacy and retention policies. Order records may be retained for accounting and legal obligations after you remove a license or uninstall the extension. Visiting the public guide also sends ordinary web request data, such as IP address and browser information, to its hosting provider. The guide adds no analytics or advertising scripts.</p>
+<h2>Protection and retention</h2>
+<p>Vault content is unencrypted until you enable vault protection in Settings. Protection encrypts stored content and search data. Record identifiers, relationships, approximate sizes and the separate license record remain visible. Protection cannot erase prior disk copies, protect against a compromised device or hide an unlocked view. Lock all windows when finished. No password reset service exists. Keep a separate protected recovery file and its passphrase safe.</p>
+<p>Full backups can be encrypted separately. Markdown, single-chat JSON, printouts and ZIP exports are readable by anyone with the file. Deleting a chat also removes its saved versions. Notes copied into memory packs remain until separately deleted. Remove packs, chats and the license in the extension, or remove the extension to clear its browser storage. Delete downloaded files and clipboard copies separately. Uninstalling can permanently remove your vault.</p>
+<h2>Questions and changes</h2>
+<p>For a privacy request, use the publisher contact on the browser store listing or the seller contact on your receipt. Please do not send chat content, keys or passphrases. Changes to these practices will be disclosed in the extension before taking effect.</p>
+</main>
+<footer><a href="index.html">Support guide</a><span>ThreadSatchel</span></footer>
+</body>
+</html>

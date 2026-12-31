@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ThreadSatchel — Cozy Local AI Memory Bridge</title>
+  <meta name="description" content="Carry AI context across ChatGPT, Claude, Gemini, DeepSeek, Perplexity, Grok, Obsidian, and coding agents (MCP) — 100% locally with zero subscriptions.">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="icons/icon32.png" alt="">
+        <span>ThreadSatchel</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#features">What it does</a>
+        <a href="#download">Download</a>
+        <a href="#pricing">Free vs Pro</a>
+        <a href="#save">Guide</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="btn btn-primary btn-sm" href="#download">Get extension</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <span class="badge">Version 1.19.0 &middot; 100% Local &middot; Zero Cloud Accounts</span>
+      <h1>Carry your AI context like a favorite notebook.</h1>
+      <p class="lead">
+        Save conversations from <strong>6 web AIs</strong>, turn what matters into reusable
+        <strong>Memory Packs</strong>, sync cleanly with your local Markdown or Obsidian folders,
+        and share context with coding agents &mdash; all tucked safely inside your own device.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#download">Download extension</a>
+        <a class="btn btn-soft" href="#features">See what it can do</a>
+        <a class="btn btn-warm" href="https://payhip.com/b/l9IFc" target="_blank" rel="noopener noreferrer">Pro &middot; $15 once</a>
+      </div>
+      <div class="chips" aria-label="Supported platforms and tools">
+        <span class="chip">ChatGPT</span>
+        <span class="chip">Claude</span>
+        <span class="chip">Gemini</span>
+        <span class="chip">DeepSeek</span>
+        <span class="chip">Perplexity</span>
+        <span class="chip">Grok</span>
+        <span class="chip">Obsidian / Markdown</span>
+        <span class="chip">Antigravity &middot; Claude Code &middot; Cursor (MCP)</span>
+      </div>
+    </section>
+
+    <!-- Features Summary -->
+    <section id="features" class="section wrap">
+      <div class="section-head">
+        <span class="eyebrow">At a glance</span>
+        <h2>Everything ThreadSatchel can do</h2>
+        <p>Built to feel calm, predictable, and yours &mdash; no accounts, no analytics, and no monthly subscriptions.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <span class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+          </span>
+          <h3>Capture 6 web AIs in one click</h3>
+          <p>Press <code>Alt+Shift+S</code> or click <strong>Save chat</strong> on ChatGPT, Claude, Gemini, DeepSeek, Perplexity, or Grok. Preserves clean Markdown, code blocks, tables, and LaTeX while stripping UI clutter and hidden turns.</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-box warm" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </span>
+          <h3>Project-scoped Vault &amp; instant search</h3>
+          <p>Keep each workspace tidy with isolated <strong>Projects</strong> (plus an <strong>All projects</strong> view). Search every word offline with MiniSearch, jump straight to matching turns, filter by tag or code, and browse version history.</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          <h3>Reusable Memory Packs &amp; safe handoff</h3>
+          <p>Pin rules, notes, and chat excerpts into <strong>Memory Packs</strong>. Attach a crisp <strong>Summary</strong> (representing every enabled note) or <strong>Full text</strong> <code>.md</code> / <code>.txt</code> straight into another AI draft &mdash; secrets are flagged first and it never presses Send.</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-box warm" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          </span>
+          <h3>Two-way local folder &amp; Obsidian sync</h3>
+          <p>Link any local folder on Chromium, Edge, or Opera. Click <strong>Sync</strong> in the header to recursively pull your Markdown notes, save Vault chats into your project Memory Pack, and write lossless <code>&lt;!-- ts-note --&gt;</code> files back to disk.</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </span>
+          <h3>Free MCP bridge &amp; <code>SKILL.md</code> export</h3>
+          <p>Pair with the zero-dependency local MCP plugin (<code>v1.2.0</code>, 13 tools including <code>ts_read_chat</code>, <code>ts_read_note</code>, <code>ts_save_memory</code>, and <code>ts_export_skill</code>) so Antigravity, Claude Code, and Cursor read and update the same folder.</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-box warm" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <h3>Private &amp; encrypted on your device</h3>
+          <p>Zero cloud storage and zero telemetry. Protect your vault and full backups for free with a passphrase (PBKDF2 600k + AES-GCM-256), and enjoy a 9-language interface switcher right inside the side panel.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3-Step Flow -->
+    <section class="section wrap">
+      <div class="flow-card">
+        <div class="section-head">
+          <span class="eyebrow">Simple rhythm</span>
+          <h2>How it fits into your day</h2>
+          <p>Three gentle steps from a scattered chat tab to organized, portable project memory.</p>
+        </div>
+        <div class="grid-3">
+          <div>
+            <span class="step-num">1</span>
+            <h3>Pick a Project</h3>
+            <p>Choose your workspace in the header (or stay on <strong>All projects</strong>) so every chat and note lands in its own tidy folder.</p>
+          </div>
+          <div>
+            <span class="step-num">2</span>
+            <h3>Save chat &amp; memory</h3>
+            <p>Click <strong>Save chat</strong> on any supported AI, star key replies, or pull your local Markdown notes right into a Memory Pack.</p>
+          </div>
+          <div>
+            <span class="step-num">3</span>
+            <h3>Sync or carry anywhere</h3>
+            <p>Click <strong>Sync</strong> to update your local folder &amp; coding agent, or attach a Summary / Full text file into a fresh AI chat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="section wrap">
+      <div class="download-band">
+        <div class="section-head">
+          <span class="eyebrow">Direct downloads &middot; v1.19.0</span>
+          <h2>Download ThreadSatchel for your browser</h2>
+          <p>Unzip the file for your browser and load it locally in under a minute. Free forever, no sign-in required.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="dl-card">
+            <h3>Chrome, Edge &amp; Brave</h3>
+            <p>Also works on Vivaldi &amp; Arc with native Side Panel and direct two-way local folder sync.</p>
+            <a class="btn btn-primary" href="downloads/threadsatchel-v1.19.0-chromium.zip" download>Download Chromium (.zip)</a>
+            <p class="dl-meta">Requires Chrome / Edge 137+ &middot; MV3</p>
+          </div>
+
+          <div class="dl-card">
+            <h3>Mozilla Firefox</h3>
+            <p>Uses Firefox&rsquo;s native sidebar panel plus Obsidian-structured ZIP export and the MCP bridge.</p>
+            <a class="btn btn-soft" href="downloads/threadsatchel-v1.19.0-firefox.zip" download>Download Firefox (.zip)</a>
+            <p class="dl-meta">Requires Firefox 129+ &middot; MV3</p>
+          </div>
+
+          <div class="dl-card">
+            <h3>Opera &amp; Opera GX</h3>
+            <p>Built for Opera&rsquo;s sidebar action with local IndexedDB search and direct folder sync support.</p>
+            <a class="btn btn-soft" href="downloads/threadsatchel-v1.19.0-opera.zip" download>Download Opera (.zip)</a>
+            <p class="dl-meta">Opera &amp; Opera GX &middot; MV3</p>
+          </div>
+        </div>
+
+        <div class="dl-note">
+          <details>
+            <summary>30-second install walkthrough (unpacked ZIP)</summary>
+            <ol>
+              <li><strong>Unzip</strong> the downloaded file into a permanent folder (don&rsquo;t delete or rename it later, so your local vault stays linked to the same extension ID).</li>
+              <li><strong>Chrome / Edge / Brave / Opera:</strong> open <code>chrome://extensions</code> (or <code>edge://extensions</code>), toggle <strong>Developer mode</strong> on, click <strong>Load unpacked</strong>, and select the unzipped folder.</li>
+              <li><strong>Firefox:</strong> open <code>about:debugging#/runtime/this-firefox</code>, click <strong>Load Temporary Add-on&hellip;</strong>, and pick <code>manifest.json</code> inside the unzipped folder.</li>
+              <li>Pin ThreadSatchel to your toolbar, press <code>Alt+Shift+M</code>, and grant access only to the AI sites you use.</li>
+            </ol>
+          </details>
+
+          <details>
+            <summary>Optional: connect the free local MCP plugin (v1.2.0)</summary>
+            <p>Point Claude Code, Cursor, or Antigravity at the bundled zero-dependency server so your coding agent can search chats, read root docs, save notes, and export token-safe <code>SKILL.md</code> files:</p>
+            <pre><code>{
+  "mcpServers": {
+    "threadsatchel": {
+      "command": "node",
+      "args": ["/path/to/plugins/threadsatchel/server/mcp_server.mjs"]
+    }
+  }
+}</code></pre>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free vs Pro -->
+    <section id="pricing" class="section wrap">
+      <div class="section-head">
+        <span class="eyebrow">Simple pricing</span>
+        <h2>Free for everyday notes. One-time Pro if you outgrow it.</h2>
+        <p>No recurring billing. Keep your data local either way.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="price-card">
+          <span class="badge" style="align-self:flex-start;margin-bottom:0.2rem">Forever Free</span>
+          <div class="price-tag">$0 <span>no account needed</span></div>
+          <ul class="check-list">
+            <li>Save chats from all 6 web AIs (ChatGPT, Claude, Gemini, DeepSeek, Perplexity, Grok)</li>
+            <li>Offline full-text search, tags, versions, selective turns &amp; Code Snippets view</li>
+            <li>Passphrase vault encryption &amp; encrypted backup/restore</li>
+            <li>Single <code>.md</code> / <code>.json</code> export, <code>Export SKILL.md</code> &amp; duplicate note cleanup</li>
+            <li>Free local MCP plugin (v1.2.0, 13 tools) &amp; 9-language UI switcher</li>
+            <li>Up to <strong>3 Projects</strong>, <strong>2 Memory Packs</strong>, <strong>5 Templates</strong> &amp; <strong>100,000</strong> new memory tokens/month</li>
+          </ul>
+          <a class="btn btn-soft" href="#download">Download Free</a>
+        </div>
+
+        <div class="price-card featured">
+          <span class="badge badge-warm" style="align-self:flex-start;margin-bottom:0.2rem">One-time lifetime license</span>
+          <div class="price-tag">$15 <span>launch &middot; reg. $19&ndash;$24 once</span></div>
+          <ul class="check-list">
+            <li><strong>Unlimited</strong> Projects, Memory Packs, monthly tokens &amp; Prompt Templates</li>
+            <li>Two-way local folder &amp; Obsidian sync with 1-click header <strong>Quick Sync</strong></li>
+            <li>Batch multi-file (<strong>One file per note</strong>) &amp; ZIP handoff</li>
+            <li>Multi-chat <strong>Project Brief Merger</strong> &amp; bulk <code>.md</code> import</li>
+            <li>Bulk ChatGPT / Claude <code>conversations.json</code> archive import</li>
+            <li>Folder ZIP export &amp; Print/PDF export across <strong>3 browser profiles</strong> (7-day offline access)</li>
+          </ul>
+          <a class="btn btn-primary" href="https://payhip.com/b/l9IFc" target="_blank" rel="noopener noreferrer">Get ThreadSatchel Pro</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cozy Guide & Troubleshooting -->
+    <section class="section wrap">
+      <div class="section-head">
+        <span class="eyebrow">Support guide</span>
+        <h2>Quick answers whenever you need them</h2>
+        <p>Everything is designed to stay out of your way until you want a hand.</p>
+      </div>
+
+      <details id="save">
+        <summary>Save your first chat</summary>
+        <ol>
+          <li>Open ThreadSatchel from the toolbar (or press <strong>Alt+Shift+M</strong>). In <strong>Settings</strong>, grant access to the AI site you want to use.</li>
+          <li>Open a conversation and scroll through earlier messages so they load, then click <strong>Save chat</strong> (or press <strong>Alt+Shift+S</strong>).</li>
+          <li>Review the saved chat. Use <strong>Select turns</strong> to promote specific messages or export Markdown, and check <strong>Versions</strong> if a later capture differs.</li>
+        </ol>
+        <aside class="warm">Images, files, hidden branches, and messages unloaded by the site may be absent. Always scroll up first on long chats.</aside>
+      </details>
+
+      <details id="packs">
+        <summary>Carry a chat or Memory Pack to another AI</summary>
+        <ol>
+          <li>Open <strong>Share this chat</strong> in Vault or open <strong>Memory</strong> to combine multiple notes into a pack.</li>
+          <li>Check only the notes you want to include. Choose <strong>Summary</strong> (shorter excerpts covering every enabled note) or <strong>Full text</strong>.</li>
+          <li>Open the destination chat, verify the site name, click <strong>Attach to</strong> that site, then <strong>Confirm attachment</strong>. You press Send yourself.</li>
+        </ol>
+        <aside>If an editor rejects Markdown, open <strong>File options &rarr; Use .txt</strong>. For multiple files, enable <strong>One file per note</strong> (Pro) or download the ZIP and upload manually.</aside>
+      </details>
+
+      <details id="activate">
+        <summary>Activate a Pro license key</summary>
+        <ol>
+          <li>Open the Payhip download page from your receipt and copy the full key starting with <code>TS1-</code>.</li>
+          <li>In <strong>Settings &rarr; Plan &amp; license</strong>, paste your key and click <strong>Continue with Google</strong>.</li>
+          <li>Confirm your Google account in the tab that opens. Up to <strong>3 browser profiles</strong> stay active at once with <strong>7-day offline access</strong> (signing in on a 4th replaces the oldest profile).</li>
+        </ol>
+        <p>Removing a key returns the browser to Free without deleting any chats or notes. After five invalid attempts, retries pause briefly (1 minute up to 1 hour) and reset after a quiet day.</p>
+      </details>
+
+      <details id="recovery">
+        <summary>Protect, back up, and restore your archive</summary>
+        <p>Use <strong>Settings &rarr; Backup &amp; recovery</strong> to export a full backup before switching browser profiles or uninstalling. Store the backup file outside the browser and keep its passphrase separately.</p>
+        <p>Vault protection and backup encryption use separate passphrases with <strong>no reset service</strong>. Merge refuses conflicting records; Replace overwrites your archive after confirmation.</p>
+      </details>
+
+      <details id="support">
+        <summary>Troubleshooting &amp; help</summary>
+        <p><strong>Capture or attach unavailable?</strong> Confirm the AI chat tab is active and site access is granted, refresh the page, or run <strong>Test selectors</strong> in Settings (it reports only version, platform, turn counts, and composer status &mdash; never chat text).</p>
+        <p><strong>Archive looks empty?</strong> Check you are using the original browser profile and unpacked folder path. Restore from your backup file before removing any copy.</p>
+        <p>For help, use the publisher contact on the store listing or your Payhip receipt &mdash; please never send private chat contents, license keys, or passphrases.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span><strong>ThreadSatchel</strong> &middot; Version 1.19.0 &middot; Made to stay local on your device.</span>
+      <div class="footer-links">
+        <a href="#features">What it does</a>
+        <a href="#download">Download</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy.html">Privacy policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
